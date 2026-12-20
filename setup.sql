@@ -1,5 +1,6 @@
 Create database sql_practical_assessment;
 USE sql_practical_assessment;
+
 Create table Products(ProductID Int primary key,
     ProductName varchar(50),Category varchar(50),
     Price INT,Stock INT,Rating double(2,1),
@@ -17,6 +18,9 @@ INSERT INTO Products VALUES
 (109, 'Adidas Shoes', 'Fashion', 5000, 18, 4.7, 10),
 (110, 'HP Laptop', 'Electronics', 48000, 7, 4.4, NULL);
 Select * from Products;
+----------------------------------------------------------------------------------------------
+
+
 USE sql_practical_assessment;
 CREATE TABLE Patients (
     PatientID INT PRIMARY KEY,
@@ -40,6 +44,7 @@ INSERT INTO Patients VALUES
 (209, 'Rajesh', 48, 'Asthma', 18000, 'Paid', '2026-12-16'),
 (210, 'Anitha', 38, 'Diabetes', 28000, 'Pending', NULL);
 SELECT * FROM Patients;
+------------------------------------------------------------------------------------
 USE sql_practical_assessment;
 CREATE TABLE FoodOrders (
     OrderID INT PRIMARY KEY,
@@ -63,6 +68,9 @@ INSERT INTO FoodOrders VALUES
 (309, 'Rajesh', 'Dominos', 1100, 50, 'Delivered', 4.7),
 (310, 'Anitha', 'Pizza Hut', 800, 40, 'Pending', 4.0);
 SELECT * FROM FoodOrders;
+
+-------------------------------------------------------------------------------------------
+
 USE sql_practical_assessment;
 CREATE TABLE MovieBookings (
     BookingID INT PRIMARY KEY,
